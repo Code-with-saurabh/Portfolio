@@ -16,7 +16,8 @@ const Works = () => {
     },
     {
       title: "Chat-app",
-      link: "https://github.com/Code-with-saurabh/Chat-app",
+      link: "https://chat-karo-v1.netlify.app/",
+      github: "https://github.com/Code-with-saurabh/Chat-app",
       tech: ["React", "Nodejs", "Express", "JavaScript", "socketjs"],
       image: "/images/chat.png",
     },
